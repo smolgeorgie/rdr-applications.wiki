@@ -4,9 +4,9 @@
 
 No Clips
 
-###
+--- 
 
-Have you ever been banned from this or another community, or have had any game bans like VAC, EAC, or others? If so, what happened?
+### Have you ever been banned from this or another community, or have had any game bans like VAC, EAC, or others? If so, what happened?
 
 I have never been banned in another server of community. My Steam account is free of any type of VAC banes, EAC or any other type of game ban. I do strongly believe that cheating is disrespectful and ruins the experience for yourself and others around you or against you. I have never seen cheating as a solution/option, even when I absolutely blew at a game (which happens occasionally :) )
 
@@ -17,6 +17,8 @@ I have never been banned in another server of community. My Steam account is fre
 My roleplay experience has been significant. I started over a year ago and I have been pleasantly surprised by how fun it can be. The storytelling, the immersion, stepping into a different life where every single decision can change the course of events. Meeting new people and bonding with them, and most importantly, the interaction. That is what I love most.
 You are constantly on the move. Your day and your story can do a full 180 in a matter of minutes, and somehow that never gets old.
 I have been very active on another server for over a year, where I ran a ranch while also being involved in a gang operation on the side. A little chaotic, a little all over the place; much like my character. I loved drawing others into storylines, coming up with outlandish stories on the spot and making sure that anyone who crossed paths with me walked away with something worth talking about. Seeing people laugh and get excited to be around was what made it all worthwhile.
+
+--- 
 
 ### What do you think makes a great roleplayer?
 
@@ -38,15 +40,21 @@ She threw herself into everything the ranch had to offer. Raised cattle, cared f
 
 She is the kind of person who will open her door to a complete stranger, share her last meal and mean every word of it. She will go a thousand miles for someone out of pure generosity and not think twice about it. Honest to a fault, straightforward in the way only the Dutch can truly pull off and not particularly interested in softening things for the sake of it. If she thinks something, you will probably know. Cross her though, and you will not hear about it. That is the part people tend to underestimate. She will not make a scene. She will not say a word. She will smile, carry on and file it away somewhere very quietly. A grudge with her is not loud; it simmers. And it tends to have consequences eventually, in ways that are very hard to trace back to her.
 
+--- 
+
 ### You are in town when suddenly you see a group of Lawmen chasing a criminal through the street. A gunfight follows between them. What do you do?
 
 Isabella would freeze for a second, trying to process what's going on and looking around her where the nearest and safest place is to hide. The moment she sees a good hiding spot, she will get herself out of the way as fast as her legs will carry her. When she hides, she can not help herself but peek a little to see what is going on. Ofcourse she would. She just can't help herself. She would stay low, making sure she is nowhere near the line of sight of either party. If there are other people nearby, bystanders who have not quite figured out they should move yet, she would try to grab their attention and pull them with her without a second thought. Seeing someone clueless standing in the middle of the street and being unable to do anything about it, will not let her sleep at night.
 Once the shooting dies down she would stay put for a moment and wait for the dust to settle. Then she would step out carefully, check if anyone nearby is hurt and see if there is anything she can do. She is not going to go looking for trouble or insert herself into Lawmen business; that is not her place.
 
+--- 
+
 ### You are on a train which comes screeching to a halt. Outside, you hear a group which are holding up the train. They are demanding that everybody gets off of the train. What do you do?
 
 Isabella would immediately tense up the moment the train comes to a halt, already looking around her to get a read on the situation before anyone has said a word. The second she hears the commotion outside, she would take a quite peek through the window to see what's going on. Not only out of curiosity this time, but she wants to take in all the information right away. 
 She would not panic. She would take a breath, assess and do what she is told. Getting off the train is not worth dying over and she knows that. One thing she's not: Reckless... Most of the time. Once outside she would keep her head down, stay quiet and comply. Her hands where they can be seen, no sudden movements, no smart remarks; even though the temptation is there. She would keep a close eye on the people around her though, the other passengers, making sure nobody is doing something that is going to make this situation worse than it needs to be. No way that someone is going to make the wrong move, and will get them all in more trouble that they already are. She would stay alert the entire time; taking in faces, voices, details. Not because she's planning anything, just because that's how her mind works. She can't turn it off. Her husband would call it curiosity. She would call it paying attention.
+
+--- 
 
 ### What does RDM, metagame and powergame mean?
 
@@ -62,6 +70,8 @@ Powergaming is forcing actions or outcomes onto another player without giving th
 
 An example I have, is when you get into a gunfight, get shot, ride off a cliff and even when you do survive mechanically, you will just get up and run away or ride away on your horse like nothing even happened. This is taking advantage of your survival, even though you wouldnt survive that in the real world hence: Powergaming. - This is also referred as this section in the Rules: https://ranchroleplay.com/rules#injury-stages-roleplay
 
+--- 
+
 ### How many players are allowed to be in a faction, and how many players are allowed to participate in a shootout, or commit crime together at once?
 
 To roam around the world, you can be with no more than 12 people at once. You shouldn't be doing that with a group of 10+ consistently though as this may affect potential RP. If you also in a group of 10+ to avoid or dissuade conflict, this is considered Powergamimg. Once you are in an active fight, or building up to get into a conflict, the amount of people is lowered to a max of 6 people. (https://ranchroleplay.com/rules#posse-limits) For robberies, conflicts, ambushes, or a scenario that involves multiple people, that max of 6 persists.
@@ -71,9 +81,13 @@ To roam around the world, you can be with no more than 12 people at once. You sh
 It is allowed, hence you have approval OOC or through DM. This consent can be revoked at any time. (https://ranchroleplay.com/rules#torture-roleplay-and-consent). You can ask approval OOC by using the /me command. Quick example of something small I have been through: They asked through the /me command if they could cut off my ponytail. I did consent and changed my hairstyle to a short hairdo. 
 There are two important things to keep in mind though: you can never torture someone and then kill them afterwards, those are two separate things that can't be combined. And if you do torture someone, you automatically give them the right to torture you back in a future scene. The reason this consent is important is because you never know what someone has been through in their real life, like trauma. Certain scenes might trigger a person. It can also because some people are more sensitive in that matter than others. Asking for consent never hurts.
 
+--- 
+
 ### What do you do if you are roleplaying and somebody is breaking the rules?
 
 While the scene is still active, I won't do anything about it. I act through the scene accordingly and finish it. Breaking character mid scene doesn't just affect me; it pulls everyone else out of their immersion too and that's not fair on them. Whatever is happening, I'll see it through. Once the scene is over, I step away and move somewhere I'm alone or safe. Then I make sure to fill in a ticket to staff with proof or a detailed explanation of what happened. A recording, or a clear timeline; whatever I have available. The more detail the better, because staff can only act on what they're given. I also won't be making it personal or confronting the person directly. That never leads anywhere good and it's not my place to handle it. That's what staff is there for and I trust them to deal with it accordingly.
+
+--- 
 
 ### Why is it important to not break character?
 
