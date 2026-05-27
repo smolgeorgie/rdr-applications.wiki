@@ -10,6 +10,8 @@ Have you ever been banned from this or another community, or have had any game b
 
 I have never been banned in another server of community. My Steam account is free of any type of VAC banes, EAC or any other type of game ban. I do strongly believe that cheating is disrespectful and ruins the experience for yourself and others around you or against you. I have never seen cheating as a solution/option, even when I absolutely blew at a game (which happens occasionally :) )
 
+--- 
+
 ### Please tell us about your roleplay experience so far
 
 My roleplay experience has been significant. I started over a year ago and I have been pleasantly surprised by how fun it can be. The storytelling, the immersion, stepping into a different life where every single decision can change the course of events. Meeting new people and bonding with them, and most importantly, the interaction. That is what I love most.
