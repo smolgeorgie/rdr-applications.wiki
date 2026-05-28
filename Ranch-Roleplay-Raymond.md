@@ -1,3 +1,6 @@
+## **Rule break**
+When someone is breaking a rule, my first instinct isn't to jump in and call it out on the spot. As long as the scene is still going, I let it run. Stopping everything mid-scene to address a rule break does more damage than the rule break itself half the time, it pulls everyone out of the moment and kills whatever was being built. The story continues until I can naturally and cleanly step away from the situation without making a scene of it. Once I'm clear or safe, that's when I open a ticket with staff and lay everything out for them. What happened, when it happened, as much detail as I can give them to work with. It's not my place to point fingers at someone in the middle of a server, embarrass them publicly or try to handle it myself. Staff exist for a reason and going through the proper channels is just the right way to do it. Honestly it also just keeps your own experience cleaner. Getting into arguments over rule breaks in the moment rarely ends well for anyone involved. 
+
 ## **Experience**
 I've been roleplaying since 2019, so about 7 years now across both FiveM and RedM servers. I've seen a lot, been through a lot, made some genuinely great memories and a few I'd probably do differently if I could. 
 
